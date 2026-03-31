@@ -106,7 +106,7 @@ export default function ProductsPage() {
                 muted
                 loop
                 playsInline
-                className="w-full aspect-video object-cover"
+                className="w-full aspect-square object-cover"
               />
             </div>
           </FadeIn>
